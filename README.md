@@ -15,6 +15,8 @@ writeFileSync('title.svg', renderTitle('How it works'));
 
 The SVG uses browser animation and can be embedded in a web page. Options include `width`, `height`, `ink`, `background`, and `duration`. MIT licensed, no runtime dependencies.
 
+Try the lightweight [Hugging Face animated title demo](https://huggingface.co/spaces/Dove1111/aiwhiteboard-video-svg-demo). Its standalone source is in [`hf-space/`](./hf-space/).
+
 ## Additional SVG packages
 
 Small local SVG utilities are maintained in [`python/`](./python/), [`jsr/`](./jsr/), and [`rust/`](./rust/). They do not call the website's export or AI service.
